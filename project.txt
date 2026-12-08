@@ -4,3 +4,4 @@ repository:experiment7
 purpose:audit repository history and accountability
 commands:git log,git show,git blame
 author tracking:git records commit author and timestamp
+audit process:inspect commits and trace file modifications
