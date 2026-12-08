@@ -8,3 +8,4 @@ audit process:inspect commits and trace file modifications
 final report:commit history and line attribution
 version 2: history inspection completed 
 version 3:author and date filtering verified
+version 4:commit inspection completed
