@@ -1,0 +1,11 @@
+^5fb5d0d (yuvasri 2026-12-08 20:34:52 +0530  1) git repository history audit
+^5fb5d0d (yuvasri 2026-12-08 20:34:52 +0530  2) this repository demonstrates git history tracking
+d5d961ed (yuvasri 2026-12-08 20:42:54 +0530  3) repository:experiment7
+d5d961ed (yuvasri 2026-12-08 20:42:54 +0530  4) purpose:audit repository history and accountability
+34802614 (yuvasri 2026-12-08 20:44:55 +0530  5) commands:git log,git show,git blame
+848c1686 (yuvasri 2026-12-08 21:12:11 +0530  6) author tracking:git records commit author and timestamp
+99cd01f9 (yuvasri 2026-12-08 21:14:05 +0530  7) audit process:inspect commits and trace file modifications
+ab929c97 (yuvasri 2026-12-08 21:16:24 +0530  8) final report:commit history and line attribution
+342d704b (yuvasri 2026-12-08 22:00:56 +0530  9) version 2: history inspection completed 
+636d40fc (yuvasri 2026-12-08 22:03:04 +0530 10) version 3:author and date filtering verified
+9a7b49b1 (yuvasri 2026-12-08 22:07:16 +0530 11) version 4:commit inspection completed
